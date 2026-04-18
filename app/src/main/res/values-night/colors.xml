@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette - Lighter tints for dark mode -->
+    <color name="primary">#818CF8</color>
+    <color name="primaryVariant">#6366F1</color>
+    <color name="primaryLight">#C7D2FE</color>
+
+    <!-- Secondary Palette -->
+    <color name="secondary">#34D399</color>
+    <color name="secondaryVariant">#10B981</color>
+
+    <!-- Backgrounds - Deep navy HFT style -->
+    <color name="background">#0B1120</color>
+    <color name="surface">#151D30</color>
+    <color name="surfaceVariant">#1B2540</color>
+    <color name="bottomNavBg">#0E1629</color>
+
+    <!-- Status Colors - Brighter for dark bg -->
+    <color name="error">#F87171</color>
+    <color name="warning">#FBBF24</color>
+    <color name="success">#34D399</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#E2E8F0</color>
+    <color name="textSecondary">#94A3B8</color>
+
+    <!-- Accent Colors -->
+    <color name="accentCyan">#22D3EE</color>
+    <color name="accentPink">#F472B6</color>
+    <color name="accentOrange">#FB923C</color>
+
+    <!-- UI Elements -->
+    <color name="progressTrack">#1E293B</color>
+    <color name="cardStroke">#1E2D4A</color>
+
+    <!-- Chart Colors - Brighter for dark mode -->
+    <color name="chart1">#818CF8</color>
+    <color name="chart2">#34D399</color>
+    <color name="chart3">#FBBF24</color>
+    <color name="chart4">#F87171</color>
+    <color name="chart5">#22D3EE</color>
+    <color name="chart6">#F472B6</color>
+    <color name="chart7">#A78BFA</color>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ExpenseTracker</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+    <string name="no_expenses">No expenses found</string>
+    <string name="budget_not_set">Set your monthly budget in Profile</string>
+    <string name="budget_exceeded">⚠ Budget Exceeded</string>
+</resources>

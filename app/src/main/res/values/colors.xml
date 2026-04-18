@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette -->
+    <color name="primary">#6366F1</color>
+    <color name="primaryVariant">#4F46E5</color>
+    <color name="primaryLight">#A5B4FC</color>
+
+    <!-- Secondary Palette -->
+    <color name="secondary">#10B981</color>
+    <color name="secondaryVariant">#059669</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F0F4F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceVariant">#F1F5F9</color>
+    <color name="bottomNavBg">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    <color name="success">#10B981</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#1E293B</color>
+    <color name="textSecondary">#64748B</color>
+
+    <!-- Accent Colors -->
+    <color name="accentCyan">#06B6D4</color>
+    <color name="accentPink">#EC4899</color>
+    <color name="accentOrange">#F97316</color>
+
+    <!-- UI Elements -->
+    <color name="progressTrack">#E2E8F0</color>
+    <color name="cardStroke">#E2E8F0</color>
+
+    <!-- Chart Colors -->
+    <color name="chart1">#6366F1</color>
+    <color name="chart2">#10B981</color>
+    <color name="chart3">#F59E0B</color>
+    <color name="chart4">#EF4444</color>
+    <color name="chart5">#06B6D4</color>
+    <color name="chart6">#EC4899</color>
+    <color name="chart7">#8B5CF6</color>
+</resources>
